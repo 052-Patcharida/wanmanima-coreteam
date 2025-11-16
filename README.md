@@ -1,2 +1,2 @@
-# wanmanima-coreteam
-invertor project management 
+# เเว่นมานี่มา 🦍
+## member 101
